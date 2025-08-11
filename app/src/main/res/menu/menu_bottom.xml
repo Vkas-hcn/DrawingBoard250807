@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_palette"
+        android:icon="@drawable/ic_palette_2"
+        android:title="调色板" />
+
+    <item
+        android:id="@+id/nav_brush"
+        android:icon="@drawable/ic_huabi_2"
+        android:title="画笔" />
+
+    <item
+        android:id="@+id/nav_eraser"
+        android:icon="@drawable/ic_xiangpica_2"
+        android:title="橡皮擦" />
+
+    <item
+        android:id="@+id/nav_download"
+        android:icon="@drawable/ic_xiazai_2"
+        android:title="下载" />
+
+    <item
+        android:id="@+id/nav_complete"
+        android:icon="@drawable/ic_wancheng_2"
+        android:title="完成" />
+</menu>
